@@ -1,13 +1,13 @@
 ---
-title: About Title # will be overwritten by SEO.title below
+title: manual # will be overwritten by SEO.title below
 date: 2020-08-05
 layout: page
 eleventyNavigation:
   key: main
-  title: About # as it will appear in the nav
+  title: od man # as it will appear in the nav
   order: 2 # order to display in the nav
 seo:
-  title: About Us # overrides 'title' above on both Page and META
+  title: # overrides 'title' above on both Page and META
   description:
   image:
 ---
