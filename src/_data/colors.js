@@ -235,7 +235,7 @@ module.exports = {
 	},
 	footerCustom: {
 		barBg: 'bg-gray-900',
-		text: 'text-gray-100',
+		text: 'text-gray-400',
 	},
 
 	/**
